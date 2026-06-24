@@ -5,8 +5,9 @@
 This code is an official implementation of STMFNet.
 
 <div align="center">
-  <img src="figs/STMFNet_01.png"/>
+  <img src="figs/overview_01.png"/>
 </div><br/>
+
 
 
 ## Overview
